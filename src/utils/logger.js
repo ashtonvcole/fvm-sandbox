@@ -27,14 +27,26 @@ export const Logger = {
     
     // Shortcuts for each kind of message
     
+    /**
+     * Log an informational message. No action is needed by the user.
+     * @param {string} message - The message to log.
+     */
     info(message) {
         this.log(message, "info");
     },
     
+    /**
+     * Log a warning message. The code still works but there may be problems.
+     * @param {string} message - The message to log.
+     */
     warn(message) {
         this.log(message, "warn");
     },
     
+    /**
+     * Log an error message. A code-breaking problem ocurred.
+     * @param {string} message - The message to log.
+     */
     error(message) {
         this.log(message, "error");
     },
