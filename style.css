@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    font-family: monospace;
+    display: flex;
+    gap: 20px;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+#sim-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+canvas {
+    background-color: #000;
+    border: 1px solid #444;
+    width: 512px;
+    height: 512px;
+    image-rendering: pixelated;
+}
+
+#log-container {
+    flex-grow: 1;
+    background-color: #000;
+    border: 1px solid #444;
+    padding: 10px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
+
+.log-error {
+    color: #f44336;
+}
+
+.log-info {
+    color: #4caf50;
+}
+
+.log-warn {
+    color: #ff9800;
+}

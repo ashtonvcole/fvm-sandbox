@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGPU FVM Sandbox</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <div id="sim-container">
+        <h1>FVM Sandbox</h1>
+        <h2>Debugging Interface</h2>
+        <canvas id="sim-canvas"></canvas>
+        <div>
+            <button id="btn-play">Play/Pause</button>
+            <button id="btn-step">Step</button>
+            <button id="btn-reset">Reset</button>
+        </div>
+    </div>
+    <div id="log-container" id="terminal-log"></div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
