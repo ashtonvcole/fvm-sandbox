@@ -1,0 +1,9 @@
+2026-06-07
+
+Over the last Spring break, I decided that I wanted to write my own web-based shallow water solver, inspired by [PavelDoGreat](https://github.com/PavelDoGreat)'s [fluid simulator](https://paveldogreat.github.io/WebGL-Fluid-Simulation/). There are a few reasons behind this. First, a lightweight, real-time, interactive tool gives good intuition for partial differential equations (PDEs). It seems like a great visual way to explain my research to lay people. Lastly, it sounds fun. Playing around with fluids is fun!
+
+Before I could even start, there was one big problem: I don't do web development. I mainly work in Fortran, Python, and C. My only web experience consists of a [now-defunct website](https://autowaredevelopment.com/tennis/home.php) I designed for my tennis team in high school. I learned the basics of HTML, JavaScript, CSS, PHP, and SQL, but [WebGPU](https://webgpu.org) was entirely novel to me.
+
+This is where my last goal comes in: vibecoding. I have been reluctant to adopt language models in my research. I don't like the notion of handing over critical thinking to a neural network. However, I see the opportunity to explore an intermediate method. I bring in a lot of prior knowledge on partial differential equations, solution methods, and general programming principles. The language model fills in my knowledge gaps on particulars. I might ask it to write WebGPU code or develop an algorithm but at the end of the day I'm the one evaluating the code and selectively incorporating it into the final product.
+
+Eye for generality
